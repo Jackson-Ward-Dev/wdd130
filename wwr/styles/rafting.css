@@ -76,7 +76,7 @@ header, main, footer{
     height: auto;
 
 }
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -183,3 +183,85 @@ footer a img {
     text-decoration: none;
    
 }
+h1 {
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    font-family: var(--heading-font);
+    background-color: var(--secondary-color-opacity);
+    color: black;
+    margin-top: 20px;
+
+}
+
+
+iframe {
+    width: 100%;
+    border: 2px solid var(--accent2-color);
+
+}
+.map-form {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background-color: var(--accent1-color);
+    color: black;
+    margin-bottom: 20px;
+    padding: 1rem;
+}
+form {
+width: 100%;
+border: 2px solid var(--accent2-color);
+display: grid;
+padding: 10px;
+
+}
+fieldset{
+    display: grid;
+    gap: 5px;
+    padding: 10px;
+    margin: 10px;
+}
+
+label, textarea, button {
+    display: block;
+    margin-top: 5px;
+    
+}
+button {
+        margin: 5px;
+        background-color: var(--secondary-color);
+        color: black;
+        border: 2px solid var(--primary-color);
+        border-radius: 5px;
+        padding: 10px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    button:hover, button:focus-visible {
+        background-color: var(--accent2-color);
+    }
+    input[type="checkbox"], input[type="radio"] {
+        margin-right: 5px;
+    }
+    .staff {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    font-size: 1.25rem;
+    gap: 1rem;
+    padding: 10px;
+    background-color: var(--secondary-color);
+    text-align: center;
+    color: black;
+    border: 8px solid var(--primary-color);
+
+
+    
+    }
+    .staff img {
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+        border: 4px solid var(--accent2-color);
+    }
