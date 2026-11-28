@@ -188,10 +188,22 @@ h1 {
     padding: 16px;
     text-align: center;
     font-family: var(--heading-font);
-    background-color: var(--secondary-color-opacity);
+    background-color: var(--secondary-color);
     color: black;
     margin-top: 20px;
+    margin-bottom: 20px;
+    border: 5px solid var(--primary-color);
 
+}
+.address {
+    text-align: center;
+    font-family: var(--heading-font);
+    color: black;
+    background-color: var(--secondary-color);
+    border: 5px solid var(--primary-color);
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin-bottom: 10px;
 }
 
 
@@ -209,6 +221,7 @@ iframe {
     color: black;
     margin-bottom: 20px;
     padding: 1rem;
+    border: 3px solid var(--accent2-color);
 }
 form {
 width: 100%;
