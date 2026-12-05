@@ -404,9 +404,6 @@ thead th {
     text-align: center;
     margin-top: 10px;
 }
-.questions_p{
-    color: black;
-}
 
 .history, .map-form, .about_div, .about_trips, .questions_div {
     background-color: var(--accent1-color);
