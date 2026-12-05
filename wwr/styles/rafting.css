@@ -13,6 +13,9 @@ box-sizing: border-box;
     --heading-font:"Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
     --secondary-color-opacity: rgba(233, 216, 166, 0.8);
+    --accent2-border: 2px solid var(--accent2-color);
+    --dark-border: 5px solid var(--primary-color);
+    
 }
 
 header{
@@ -34,7 +37,7 @@ header img{
     margin: 5px;
     display: grid;
     justify-self: center;
-    border: 2px solid var(--accent2-color);
+    border: var(--accent2-border);
 }
 .nav {
     display: flex;
@@ -44,7 +47,8 @@ header img{
 }
 
 .nav a {
-    border: 2px solid var(--accent2-color);
+    border: var(--accent2-border);
+    border-radius: 5px;
     text-decoration: none;
     color: black;
     background-color: white;
@@ -97,14 +101,13 @@ footer a img {
 }
 
 h1 {
-    width: 80%;
-    padding: 16px;
+    width: 90%;
+    padding: 8px;
     text-align: center;
     font-family: var(--heading-font);
-    background-color: var(--secondary-color);
-    color: black;
+
     margin: 20px auto;
-    border: 5px solid var(--primary-color);
+    border: var(--dark-border);
 }
 
 .hero {
@@ -121,9 +124,9 @@ h1 {
     top: 0;
     left: 0;
     right: 0;
-    
     background-color: var(--secondary-color-opacity);
 }
+
 h2 {
     position: relative;
     padding: 16px;
@@ -171,14 +174,14 @@ h2 {
 .history img {
 width: 100%;
 height: auto;
-border: 5px solid #F77F00;
+border: 5px solid var(--accent2-color);
 }
 .adventure {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 10px;
     padding: 10px;
-    background-color: #F77F00;
+    background-color: var(--accent2-color);
     color: black;
 }
 
@@ -198,7 +201,7 @@ figcaption{
     font-family: var(--heading-font);
     color: black;
     background-color: var(--secondary-color);
-    border: 5px solid var(--primary-color);
+    border: var(--dark-border);
     font-size: 1.5rem;
     padding: 1rem;
     width: 80%;
@@ -208,7 +211,7 @@ figcaption{
 
 iframe {
     width: 100%;
-    border: 2px solid var(--accent2-color);
+    border: var(--accent2-border);
     height: 500px;
     aspect-ratio: 4/3;
     width: 100%;
@@ -227,7 +230,7 @@ iframe {
 }
 form {
 width: 100%;
-border: 2px solid var(--accent2-color);
+border: var(--accent2-border);
 display: grid;
 padding: 10px;
 
@@ -246,7 +249,7 @@ label, textarea, button {
 }
 button {
         margin: 5px;
-        background-color: var(--secondary-color);
+        background-color: white;
         color: black;
         border: 2px solid var(--primary-color);
         border-radius: 5px;
@@ -266,9 +269,7 @@ button {
     font-size: 1.25rem;
     gap: 1rem;
     padding: 10px;
-    background-color: var(--secondary-color);
     text-align: center;
-    color: black;
     border: 8px solid var(--primary-color);
 
 
@@ -280,3 +281,135 @@ button {
         object-fit: cover;
         border: 4px solid var(--accent2-color);
     }
+
+    /*ABOUT US */
+
+    .about_div{
+        display: grid;
+        padding: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+        align-items: center;
+        border:var(--dark-border);
+        border-bottom: none;
+        
+            }
+
+
+
+    .img_about{
+       
+        width: 100%;
+        height: auto;
+        border: var(--accent2-border);
+        justify-self: center;
+    }
+
+.about_trips{
+       display: grid;
+        padding: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+        align-items: center;
+        border: var(--dark-border);
+        border-top: none;
+}
+
+.trips_div {
+    padding: 10px;
+    border: var(--accent2-border);
+    text-align: center;
+
+}
+.trips_p{
+    padding: 10px;
+    color: black;
+}
+.trips_button{
+    display: inline-block;
+     border: var(--accent2-border);
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 5px;
+}
+.trips_button:hover, .trips_button:focus-visible {
+    background-color: var(--accent1-color);
+}
+
+/*TRIPS */
+
+.trips_text{
+    text-align: center;
+    border: var(--dark-border);
+    padding: 1rem;
+    font-size: 1.2rem;
+
+   
+}
+
+
+.trip_type{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    font-size: 1.1rem;
+    gap: 1rem;
+    padding: 10px;
+   
+    text-align: center;
+    color: black;
+    
+}
+.trip_type img {
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+        border: 4px solid var(--accent2-color);
+    }
+
+    table {
+    border-collapse: collapse;
+    border: var(--dark-border);
+    letter-spacing: 1px;
+
+
+}
+th, td {
+    border: var(--accent2-border);
+    padding: 5px;
+    text-align: center;
+    color: black;
+    background-color: var(--secondary-color);
+}
+
+tbody th{
+    background-color: var(--accent1-color);
+}
+
+thead th {
+    background-color: var(--accent1-color);
+    color: black;
+    font-weight: 700;
+
+}
+.questions_div {
+    padding: 10px;
+    border: var(--accent2-border);
+    text-align: center;
+    margin-top: 10px;
+}
+.questions_p{
+    color: black;
+}
+
+.history, .map-form, .about_div, .about_trips, .questions_div {
+    background-color: var(--accent1-color);
+    
+}
+.staff, .trips_text, .trips_div, .form_about, h1 {
+    background-color: var(--secondary-color);
+    color: black;
+
+}
