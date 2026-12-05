@@ -10,7 +10,7 @@ box-sizing: border-box;
     --secondary-color: #E9D8A6;/* sandy tan*/
     --accent1-color: #0A9396;/* turquooiose water*/
     --accent2-color: #F77F00;/* canyon orange*/
-    --heading-font:"Times New Roman", "Georgia", serif;
+    --heading-font:"Trebuchet MS", Verdana, sans-serif;
     --body-font: Arial, Helvetica, sans-serif;
     --secondary-color-opacity: rgba(233, 216, 166, 0.8);
     --accent2-border: 2px solid var(--accent2-color);
@@ -133,6 +133,10 @@ h2 {
     text-align: center;
     color:black;
     grid-column: 1/-1;
+    font-family: var(--heading-font);
+}
+h3, h4{
+    font-family: var(--heading-font);
 }
 .hero article {
     position: absolute;
